@@ -136,7 +136,18 @@ var I18N = {
   "proj.r2r.partners": "<span class=\"icon solid fa-users\" aria-hidden=\"true\"></span> 22 socis d’Europa i l’Àfrica · Coordinat per ARVALIS",
   "proj.r2r.desc": "Desenvolupa eines de fenotipatge, genètiques i de modelització per millorar cereals, patates i lleguminoses amb caràcters radiculars adaptats als climes futurs, i fer així els sistemes de rotació de cultius més resilients al canvi ambiental.",
   "proj.r2r.role": "<strong>El meu paper:</strong> fenotipatge amb drons dels caràcters aeris als assajos de camp de l’IRTA, com a complement de les avaluacions dels caràcters radiculars.",
-  "proj.web": "Web del projecte"
+  "proj.web": "Web del projecte",
+  "proj.completed": "Finalitzats",
+  "proj.irta": "Fitxa del projecte (IRTA)",
+  "proj.lead.irta": "<span class=\"icon solid fa-users\" aria-hidden=\"true\"></span> IRTA · IP: Marta Da Silva Lopes",
+  "proj.rw.title": "Del rendiment a la qualitat: reconfiguració dels sistemes de blat per una productivitat predicible i una qualitat de panificació",
+  "proj.rw.grant": "<span class=\"icon solid fa-euro-sign\" aria-hidden=\"true\"></span> Agència Estatal d’Investigació (AEI) · PID2025-171995OR-I00",
+  "proj.rw.desc": "Construeix un marc integrat genètic, agronòmic i digital per a un blat mediterrani de rendiment estable, eficient en l’ús del nitrogen, resilient al canvi climàtic i d’alta qualitat panificable, combinant la millora orientada a la qualitat, una gestió precisa del nitrogen i el fenotipatge predictiu.",
+  "proj.rw.role": "<strong>El meu paper:</strong> el fenotipatge predictiu: seguiment amb drons dels assajos de blat i models que prediuen el rendiment i la qualitat del gra a partir de les dades dels sensors.",
+  "proj.wr.title": "Els recursos genètics per a afrontar els reptes de la millora en blat: canvi climàtic i resistència a malalties. Millora de l’eficàcia en la selecció entre ambients",
+  "proj.wr.grant": "<span class=\"icon solid fa-euro-sign\" aria-hidden=\"true\"></span> Agència Estatal d’Investigació (AEI) · PID2022-136580OR-I00",
+  "proj.wr.desc": "Estudia com les varietats de blat fariner que es registrin a Espanya en les properes dècades es poden adaptar al canvi climàtic en condicions mediterrànies: tolerància a la sequera primerenca (hivernal) i a la sequera terminal combinada amb calor durant l’ompliment del gra, i resistència a les malalties que s’espera que s’estenguin amb l’escalfament, mantenint la qualitat del gra dins dels requisits de la indústria. La predicció genòmica s’utilitza per fer més precisa la selecció entre ambients.",
+  "proj.wr.role": "<strong>El meu paper:</strong> fenotipatge amb drons dels assajos de camp de blat i anàlisi de les dades de cultiu resultants entre ambients."
  },
  "es": {
   "logo": "<strong>Bienvenidos</strong> a mi portafolio",
@@ -274,7 +285,18 @@ var I18N = {
   "proj.r2r.partners": "<span class=\"icon solid fa-users\" aria-hidden=\"true\"></span> 22 socios de Europa y África · Coordinado por ARVALIS",
   "proj.r2r.desc": "Desarrolla herramientas de fenotipado, genéticas y de modelización para mejorar cereales, patatas y leguminosas con caracteres radiculares adaptados a los climas futuros, y hacer así los sistemas de rotación de cultivos más resilientes al cambio ambiental.",
   "proj.r2r.role": "<strong>Mi papel:</strong> fenotipado con drones de los caracteres aéreos en los ensayos de campo del IRTA, como complemento de las evaluaciones de los caracteres radiculares.",
-  "proj.web": "Web del proyecto"
+  "proj.web": "Web del proyecto",
+  "proj.completed": "Finalizados",
+  "proj.irta": "Ficha del proyecto (IRTA)",
+  "proj.lead.irta": "<span class=\"icon solid fa-users\" aria-hidden=\"true\"></span> IRTA · IP: Marta Da Silva Lopes",
+  "proj.rw.title": "Del rendimiento a la calidad: reconfiguración de los sistemas de trigo para una productividad predecible y una calidad panadera",
+  "proj.rw.grant": "<span class=\"icon solid fa-euro-sign\" aria-hidden=\"true\"></span> Agencia Estatal de Investigación (AEI) · PID2025-171995OR-I00",
+  "proj.rw.desc": "Construye un marco integrado genético, agronómico y digital para un trigo mediterráneo de rendimiento estable, eficiente en el uso del nitrógeno, resiliente al cambio climático y de alta calidad panadera, combinando la mejora orientada a la calidad, un manejo preciso del nitrógeno y el fenotipado predictivo.",
+  "proj.rw.role": "<strong>Mi papel:</strong> el fenotipado predictivo: seguimiento con drones de los ensayos de trigo y modelos que predicen el rendimiento y la calidad del grano a partir de los datos de los sensores.",
+  "proj.wr.title": "Los recursos genéticos para afrontar los retos de la mejora en trigo: cambio climático y resistencia a enfermedades. Mejora de la eficacia en la selección entre ambientes",
+  "proj.wr.grant": "<span class=\"icon solid fa-euro-sign\" aria-hidden=\"true\"></span> Agencia Estatal de Investigación (AEI) · PID2022-136580OR-I00",
+  "proj.wr.desc": "Estudia cómo las variedades de trigo harinero que se registren en España en las próximas décadas pueden adaptarse al cambio climático en condiciones mediterráneas: tolerancia a la sequía temprana (invernal) y a la sequía terminal combinada con calor durante el llenado del grano, y resistencia a las enfermedades que se espera que se extiendan con el calentamiento, manteniendo la calidad del grano dentro de los requisitos de la industria. La predicción genómica se utiliza para hacer más precisa la selección entre ambientes.",
+  "proj.wr.role": "<strong>Mi papel:</strong> fenotipado con drones de los ensayos de campo de trigo y análisis de los datos de cultivo resultantes entre ambientes."
  }
 };
 
