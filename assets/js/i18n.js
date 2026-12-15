@@ -147,7 +147,22 @@ var I18N = {
   "proj.wr.title": "Els recursos genètics per a afrontar els reptes de la millora en blat: canvi climàtic i resistència a malalties. Millora de l’eficàcia en la selecció entre ambients",
   "proj.wr.grant": "<span class=\"icon solid fa-euro-sign\" aria-hidden=\"true\"></span> Agència Estatal d’Investigació (AEI) · PID2022-136580OR-I00",
   "proj.wr.desc": "Estudia com les varietats de blat fariner que es registrin a Espanya en les properes dècades es poden adaptar al canvi climàtic en condicions mediterrànies: tolerància a la sequera primerenca (hivernal) i a la sequera terminal combinada amb calor durant l’ompliment del gra, i resistència a les malalties que s’espera que s’estenguin amb l’escalfament, mantenint la qualitat del gra dins dels requisits de la indústria. La predicció genòmica s’utilitza per fer més precisa la selecció entre ambients.",
-  "proj.wr.role": "<strong>El meu paper:</strong> fenotipatge amb drons dels assajos de camp de blat i anàlisi de les dades de cultiu resultants entre ambients."
+  "proj.wr.role": "<strong>El meu paper:</strong> fenotipatge amb drons dels assajos de camp de blat i anàlisi de les dades de cultiu resultants entre ambients.",
+  "proj.phd.h": "Durant el doctorat (Universitat de Barcelona)",
+  "proj.phd.intro": "Projectes en què vaig participar com a investigador predoctoral a la Universitat de Barcelona, desenvolupant mètodes de fenotipatge terrestre i aeri per a cereals i altres cultius.",
+  "proj.phd.comp": "Projectes competitius",
+  "proj.phd.contr": "Contractes i estudis aplicats",
+  "proj.phd.fenodurum": "2017–2020 · Ministeri d’Economia i Competitivitat (AGL2016-76527-R) · IP: José Luis Araus",
+  "proj.phd.iruec": "2017–2020 · CONCERT-Japan (PCIN-2017-063), Ministeri d’Economia i Competitivitat · IP: José Luis Araus",
+  "proj.phd.physnet": "2017–2019 · Xarxa temàtica AGL2016-81855-REDT, Ministeri d’Economia i Competitivitat · IP: Gustavo Slafer",
+  "proj.phd.fenomed": "2014–2017 · Ministeri d’Economia i Competitivitat (AGL2013-44147-R) · IP: José Luis Araus",
+  "proj.phd.lettuce": "2017 · Contracte de recerca amb Syngenta Espanya · IP: Shawn C. Kefauver",
+  "proj.phd.barley": "2016–2018 · Contracte de recerca amb Syngenta Espanya · IP: Shawn C. Kefauver i Maria Dolors Serret",
+  "proj.phd.cimmyt": "2016–2017 · Centre Internacional de Millora del Blat de Moro i el Blat (CIMMYT) · IP: José Luis Araus",
+  "proj.phd.icba": "Centre Internacional d’Agricultura Biosalina (ICBA) · IP: José Luis Araus",
+  "proj.phd.fao": "Organització de les Nacions Unides per a l’Alimentació i l’Agricultura (FAO) · IP: José Luis Araus",
+  "proj.phd.creaf": "Centre de Recerca Ecològica i Aplicacions Forestals (CREAF) · IP: Shawn C. Kefauver",
+  "proj.phd.navarra": "Govern de Navarra"
  },
  "es": {
   "logo": "<strong>Bienvenidos</strong> a mi portafolio",
@@ -296,7 +311,22 @@ var I18N = {
   "proj.wr.title": "Los recursos genéticos para afrontar los retos de la mejora en trigo: cambio climático y resistencia a enfermedades. Mejora de la eficacia en la selección entre ambientes",
   "proj.wr.grant": "<span class=\"icon solid fa-euro-sign\" aria-hidden=\"true\"></span> Agencia Estatal de Investigación (AEI) · PID2022-136580OR-I00",
   "proj.wr.desc": "Estudia cómo las variedades de trigo harinero que se registren en España en las próximas décadas pueden adaptarse al cambio climático en condiciones mediterráneas: tolerancia a la sequía temprana (invernal) y a la sequía terminal combinada con calor durante el llenado del grano, y resistencia a las enfermedades que se espera que se extiendan con el calentamiento, manteniendo la calidad del grano dentro de los requisitos de la industria. La predicción genómica se utiliza para hacer más precisa la selección entre ambientes.",
-  "proj.wr.role": "<strong>Mi papel:</strong> fenotipado con drones de los ensayos de campo de trigo y análisis de los datos de cultivo resultantes entre ambientes."
+  "proj.wr.role": "<strong>Mi papel:</strong> fenotipado con drones de los ensayos de campo de trigo y análisis de los datos de cultivo resultantes entre ambientes.",
+  "proj.phd.h": "Durante el doctorado (Universitat de Barcelona)",
+  "proj.phd.intro": "Proyectos en los que participé como investigador predoctoral en la Universitat de Barcelona, desarrollando métodos de fenotipado terrestre y aéreo para cereales y otros cultivos.",
+  "proj.phd.comp": "Proyectos competitivos",
+  "proj.phd.contr": "Contratos y estudios aplicados",
+  "proj.phd.fenodurum": "2017–2020 · Ministerio de Economía y Competitividad (AGL2016-76527-R) · IP: José Luis Araus",
+  "proj.phd.iruec": "2017–2020 · CONCERT-Japan (PCIN-2017-063), Ministerio de Economía y Competitividad · IP: José Luis Araus",
+  "proj.phd.physnet": "2017–2019 · Red temática AGL2016-81855-REDT, Ministerio de Economía y Competitividad · IP: Gustavo Slafer",
+  "proj.phd.fenomed": "2014–2017 · Ministerio de Economía y Competitividad (AGL2013-44147-R) · IP: José Luis Araus",
+  "proj.phd.lettuce": "2017 · Contrato de investigación con Syngenta España · IP: Shawn C. Kefauver",
+  "proj.phd.barley": "2016–2018 · Contrato de investigación con Syngenta España · IP: Shawn C. Kefauver y Maria Dolors Serret",
+  "proj.phd.cimmyt": "2016–2017 · Centro Internacional de Mejoramiento de Maíz y Trigo (CIMMYT) · IP: José Luis Araus",
+  "proj.phd.icba": "Centro Internacional de Agricultura Biosalina (ICBA) · IP: José Luis Araus",
+  "proj.phd.fao": "Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO) · IP: José Luis Araus",
+  "proj.phd.creaf": "Centro de Investigación Ecológica y Aplicaciones Forestales (CREAF) · IP: Shawn C. Kefauver",
+  "proj.phd.navarra": "Gobierno de Navarra"
  }
 };
 
